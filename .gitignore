@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Model checkpoints and weights
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Dataset files
+*.jsonl
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# System files
+.DS_Store
