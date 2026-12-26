@@ -1,6 +1,5 @@
 # config.py
 
-MODEL_NAME = "amiralifirouzi/Cassandane-qwen3-4b-persian-lora"
 TRAIN_MODEL = "outputs/lora_adapter"
 
 MAX_SEQ_LENGTH = 2048
