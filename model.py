@@ -6,7 +6,6 @@ import torch
 from unsloth import FastLanguageModel
 
 from config import (
-    MODEL_NAME,
     TRAIN_MODEL,
     MAX_SEQ_LENGTH,
     MAX_MEMORY,
